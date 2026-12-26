@@ -1,0 +1,6 @@
+{
+  "name": "SOP Builder Studio",
+  "description": "Hệ thống điều phối quy trình viết phần mềm thực chiến theo chuẩn SOP 12 Cổng — hỗ trợ đóng gói và vận hành đa nền tảng Web, Local, iPhone và Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
